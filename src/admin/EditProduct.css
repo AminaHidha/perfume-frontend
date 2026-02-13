@@ -1,0 +1,60 @@
+/* EditProduct.css */
+
+/* Container */
+.edit-product-container {
+  max-width: 450px; /* slightly narrower */
+  margin: 40px auto; /* less top margin */
+  padding: 20px; /* reduce padding */
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15); /* slightly smaller shadow */
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 12px; /* reduce gap between inputs */
+}
+
+/* Heading */
+.edit-product-container h2 {
+  text-align: center;
+  color: #3e2a1f;
+  margin-bottom: 15px; /* smaller bottom margin */
+  font-size: 24px; /* slightly smaller font */
+}
+
+/* Inputs */
+.edit-product-container input {
+  padding: 10px; /* smaller padding */
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 15px; /* slightly smaller font */
+}
+
+/* Button */
+.edit-product-container button {
+  padding: 10px; /* smaller padding */
+  border-radius: 8px;
+  border: none;
+  background-color: #c5a880;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.edit-product-container button:hover {
+  background-color: #b08a5e;
+ 
+}
+
+/* Optional: image preview */
+.image-preview {
+  width: 100%;
+  max-height: 200px; /* reduced height */
+  object-fit: contain;
+  border-radius: 8px;
+  margin-bottom: 8px; /* smaller margin */
+  border: 1px solid #ccc;
+}

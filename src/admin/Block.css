@@ -1,0 +1,81 @@
+.block-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.15);
+  background-color: #fff;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.block-container h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #3e2a1f;
+}
+
+/* User details */
+.block-container p {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #444;
+}
+
+.block-container strong {
+  color: #222;
+}
+
+/* Status */
+.block-status {
+  font-weight: bold;
+  margin-top: 5px;
+  font-size: 18px;
+}
+
+/* Buttons */
+.block-buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.block-btn {
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.block-btn.block {
+  background-color: #e74c3c; /* red */
+  color: #fff;
+}
+
+.block-btn.block:hover {
+  background-color: #c0392b;
+}
+
+.block-btn.unblock {
+  background-color: #27ae60; /* green */
+  color: #fff;
+}
+
+.block-btn.unblock:hover {
+  background-color: #1e8449;
+}
+
+.block-btn.cancel {
+  background-color: #555;
+  color: #fff;
+}
+
+.block-btn.cancel:hover {
+  background-color: #333;
+}
+ 
